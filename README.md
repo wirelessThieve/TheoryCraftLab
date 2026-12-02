@@ -14,3 +14,7 @@ The project currently contains a Rust library scaffold. From the repository root
 cargo check
 cargo test
 ```
+
+## License
+
+[MIT](LICENSE)
